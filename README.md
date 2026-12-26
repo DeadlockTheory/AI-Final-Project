@@ -17,6 +17,6 @@
 - Matplotlib
 
 ## Team Members
-- Member 1:
-- Member 2:
-- Member 3:
+- Member 1: Fatima Shabaninejad
+- Member 2: Samin Rahimi
+- Member 3: Maryam Azizi
