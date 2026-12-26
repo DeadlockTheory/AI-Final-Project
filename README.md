@@ -1,2 +1,22 @@
-# AI-Final-Project
-Artificial Intelligence Final Project – Fall 2026
+# MINDLAB - Artificial Intelligence Final Project
+
+**Course:** Artificial Intelligence
+**Semester:** Fall 2026
+**Team Size:** 3 Members
+
+## Project Structure
+
+- week1/individual_arguments: Individual intelligence arguments
+- week1/chatbot: ELIZA-style chatbot implementation
+- week1/experiment: Blind testing protocol, results, and analysis
+- week1/figures: Intelligence spectrum and experiment visualizations
+
+## Technologies
+- Python 3.11+
+- NumPy
+- Matplotlib
+
+## Team Members
+- Member 1:
+- Member 2:
+- Member 3:
